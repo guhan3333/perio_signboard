@@ -53,6 +53,7 @@ export function HomePage() {
   const [previewDestId, setPreviewDestId] = useState(destinationNodeId || null);
   const [alertDept, setAlertDept] = useState(null);
   const [pendingDestNodeId, setPendingDestNodeId] = useState(null);
+  const [pendingNavigateToPreview, setPendingNavigateToPreview] = useState(false);
   const [showStartPicker, setShowStartPicker] = useState(false);
 
   useEffect(() => {
@@ -169,6 +170,7 @@ export function HomePage() {
     if (dept && dept.status !== 'available') {
       setAlertDept(dept);
       setPendingDestNodeId(nodeId);
+      setPendingNavigateToPreview(false);
       return;
     }
     setDestinationNodeId(nodeId);
@@ -181,6 +183,21 @@ export function HomePage() {
     if (!startNodeId) {
       setShowStartPicker(true);
     }
+  };
+
+  const handleGetDepartmentDirections = (dept) => {
+    const firstClinicId = dept?.clinics?.[0];
+    if (!firstClinicId) return;
+    const targetNodeId = clinicMap.get(firstClinicId)?.nodeId || firstClinicId;
+    if (dept.status !== 'available') {
+      setAlertDept(dept);
+      setPendingDestNodeId(targetNodeId);
+      setPendingNavigateToPreview(true);
+      return;
+    }
+    if (!startNodeId) setStartNodeId('GF_RECEPTION');
+    setDestinationNodeId(targetNodeId);
+    navigate('/route-preview');
   };
 
   const handleVoiceSearch = () => {
@@ -714,7 +731,7 @@ export function HomePage() {
                     <button
                       type="button"
                       disabled={isClosed}
-                      onClick={() => handleNavigateToNode(dept.clinics[0], dept)}
+                      onClick={() => handleGetDepartmentDirections(dept)}
                       className="min-h-[44px] px-4 py-2 rounded-xl bg-[#08783E] hover:bg-[#064E2B] disabled:bg-slate-200 disabled:text-slate-500 text-white text-xs font-bold inline-flex items-center gap-1.5 transition cursor-pointer disabled:cursor-not-allowed"
                     >
                       <span>{t('department.getDirections')}</span>
@@ -735,15 +752,22 @@ export function HomePage() {
         onClose={() => {
           setAlertDept(null);
           setPendingDestNodeId(null);
+          setPendingNavigateToPreview(false);
         }}
         onProceed={() => {
           const target = pendingDestNodeId;
+          const shouldNavigate = pendingNavigateToPreview;
           setAlertDept(null);
           setPendingDestNodeId(null);
+          setPendingNavigateToPreview(false);
           if (target) {
             if (!startNodeId) setStartNodeId('GF_RECEPTION');
             setDestinationNodeId(target);
-            setPreviewDestId(target);
+            if (shouldNavigate) {
+              navigate('/route-preview');
+            } else {
+              setPreviewDestId(target);
+            }
           }
         }}
       />
