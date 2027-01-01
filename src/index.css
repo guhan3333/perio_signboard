@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-rvs-green: #08783E;
+  --color-rvs-dark: #064E2B;
+  --color-rvs-secondary: #16A34A;
+  --color-rvs-light: #EAF7EF;
+  --color-rvs-bg: #F7FAF8;
+  --color-rvs-text: #142D21;
+  --color-rvs-muted: #64748B;
+  --color-rvs-warning: #F59E0B;
+  --color-rvs-danger: #DC2626;
+}
+
+:root {
+  font-family: 'Inter', 'Noto Sans Tamil', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  color: #142D21;
+  background-color: #F7FAF8;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Mobile safe-area utilities */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+  outline: 2px solid #08783E;
+  outline-offset: 2px;
+}
+
+/* One-shot route reveal animation (no infinite loop) */
+@keyframes routeReveal {
+  from {
+    stroke-dashoffset: 1000;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.route-reveal-once {
+  stroke-dasharray: 1000;
+  stroke-dashoffset: 1000;
+  animation: routeReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .route-reveal-once {
+    animation: none !important;
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom clean scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

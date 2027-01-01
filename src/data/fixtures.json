@@ -1,0 +1,690 @@
+{
+  "version": 1,
+  "siteSettings": {
+    "collegeName": {
+      "en": "RVS Dental College & Hospital",
+      "ta": "ஆர்.வி.எஸ் பல் மருத்துவக் கல்லூரி மற்றும் மருத்துவமனை",
+      "hi": "आरवीएस डेंटल कॉलेज और अस्पताल"
+    },
+    "publicBaseUrl": "",
+    "primaryColor": "#08783E",
+    "defaultLanguage": "en",
+    "audioRate": 1.0,
+    "prerecordedAudioBaseUrl": "",
+    "adminDemoProfile": {
+      "label": "Local Demo Coordinator",
+      "scope": "Browser-only demonstration"
+    }
+  },
+  "floors": [
+    {
+      "id": "GF",
+      "order": 0,
+      "shortLabel": "G",
+      "name": {
+        "en": "Ground Floor",
+        "ta": "தரை தளம்",
+        "hi": "भूतल"
+      },
+      "viewBox": "0 0 1000 680",
+      "unverifiedDemo": false,
+      "verificationNote": "Ground Floor layout matched to supplied RVSDCH Ground Floor diagram."
+    },
+    {
+      "id": "FF",
+      "order": 1,
+      "shortLabel": "1",
+      "name": {
+        "en": "First Floor",
+        "ta": "முதல் தளம்",
+        "hi": "पहली मंजिल"
+      },
+      "viewBox": "0 0 1000 680",
+      "unverifiedDemo": false,
+      "verificationNote": "Ground Floor layout matched to supplied RVSDCH Ground Floor diagram."
+    },
+    {
+      "id": "SF",
+      "order": 2,
+      "shortLabel": "2",
+      "name": {
+        "en": "Second Floor",
+        "ta": "இரண்டாம் தளம்",
+        "hi": "दूसरी मंजिल"
+      },
+      "viewBox": "0 0 1000 680",
+      "unverifiedDemo": false,
+      "verificationNote": "Ground Floor layout matched to supplied RVSDCH Ground Floor diagram."
+    },
+    {
+      "id": "TF",
+      "order": 3,
+      "shortLabel": "3",
+      "name": {
+        "en": "Third Floor",
+        "ta": "மூன்றாம் தளம்",
+        "hi": "तीसरी मंजिल"
+      },
+      "viewBox": "0 0 1000 680",
+      "unverifiedDemo": true,
+      "verificationNote": "Approximate layout reconstructed for demo; verify room & corridor coordinates physically before production."
+    }
+  ],
+  "departments": [
+    {
+      "id": "DEPT_1",
+      "number": "1",
+      "color": "#64748B",
+      "colorName": "Grey",
+      "floorId": "GF",
+      "name": {
+        "en": "Oral Medicine and Oral Diagnosis",
+        "ta": "வாய் மருத்துவம் மற்றும் நோய் கண்டறிதல்",
+        "hi": "ओरल मेडिसिन और ओरल डायग्नोसिस"
+      },
+      "description": {
+        "en": "Primary patient screening, oral diagnosis, dental radiology consultation, and treatment planning.",
+        "ta": "முதன்மை நோயாளி பரிசோதனை, வாய் நோய் கண்டறிதல் மற்றும் சிகிச்சை திட்டமிடல்.",
+        "hi": "प्राथमिक रोगी जांच, मौखिक निदान और उपचार योजना।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["GF_1"]
+    },
+    {
+      "id": "DEPT_2",
+      "number": "2",
+      "color": "#EAB308",
+      "colorName": "Yellow",
+      "floorId": "GF",
+      "name": {
+        "en": "Periodontology and Implantology",
+        "ta": "ஈறு மருத்துவம் மற்றும் இம்பிளாண்டாலஜி",
+        "hi": "पीरियोडोंटोलॉजी और इम्प्लांटोलॉजी"
+      },
+      "description": {
+        "en": "Gum care, scaling, periodontal surgery, and dental implant placement.",
+        "ta": "ஈறு சிகிச்சை, பல் சுத்தம் செய்தல் மற்றும் டென்டல் இம்பிளாண்ட் சிகிச்சை.",
+        "hi": "मसूड़ों की देखभाल, स्केलिंग, पीरियोडोंटल सर्जरी और डेंटल इम्प्लांट।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["GF_2A", "GF_2B"]
+    },
+    {
+      "id": "DEPT_3",
+      "number": "3",
+      "color": "#E85D4A",
+      "colorName": "Coral Red",
+      "floorId": "GF",
+      "name": {
+        "en": "Oral and Maxillofacial Surgery",
+        "ta": "வாய் மற்றும் தாடை அறுவை சிகிச்சை",
+        "hi": "ओरल और मैक्सिलोफेशियल सर्जरी"
+      },
+      "description": {
+        "en": "Tooth extractions, wisdom tooth surgery, facial trauma, and minor oral surgical procedures.",
+        "ta": "பல் எடுத்தல், ஞானப்பல் அறுவை சிகிச்சை மற்றும் முக தாடை அறுவை சிகிச்சை.",
+        "hi": "दांत निकालना, अक्ल दाढ़ सर्जरी और ओरल सर्जिकल प्रक्रियाएं।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["GF_3A", "GF_3B"]
+    },
+    {
+      "id": "DEPT_4",
+      "number": "4",
+      "color": "#0EA5E9",
+      "colorName": "Sky Blue",
+      "floorId": "FF",
+      "name": {
+        "en": "Prosthodontics and Crown and Bridge",
+        "ta": "செயற்கை பல் மற்றும் கிரீடம் - பாலம் துறை",
+        "hi": "प्रोस्थोडोंटिक्स और क्राउन एंड ब्रिज"
+      },
+      "description": {
+        "en": "Complete & partial dentures, crowns, bridges, and maxillofacial prosthetics.",
+        "ta": "செயற்கை பற்கள், பல் கிரீடம் மற்றும் பாலம் பொருத்துதல்.",
+        "hi": "कृत्रिम दांत, क्राउन, ब्रिज और प्रोस्थेटिक पुनर्वास।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["FF_4A", "FF_4B"]
+    },
+    {
+      "id": "DEPT_5",
+      "number": "5",
+      "color": "#8B5CF6",
+      "colorName": "Purple",
+      "floorId": "FF",
+      "name": {
+        "en": "Pediatric and Preventive Dentistry",
+        "ta": "குழந்தைகள் மற்றும் தடுப்பு பல் மருத்துவம்",
+        "hi": "बाल एवं निवारक दंत चिकित्सा"
+      },
+      "description": {
+        "en": "Specialized dental care, preventive sealants, and gentle treatments for infants, children, and adolescents.",
+        "ta": "குழந்தைகள் மற்றும் சிறுவர்களுக்கான சிறப்பு பல் மருத்துவம் மற்றும் தடுப்பு சிகிச்சை.",
+        "hi": "बच्चों और किशोरों के लिए विशेष दंत चिकित्सा और निवारक देखभाल।"
+      },
+      "status": "delayed",
+      "waitTimeMinutes": 20,
+      "statusNote": {
+        "en": "Morning sterilization & inspection in progress.",
+        "ta": "காலை நேர ஆய்வு நடைபெற்று வருகிறது.",
+        "hi": "सुबह का निरीक्षण और स्टेरलाइजेशन जारी है।"
+      },
+      "clinics": ["FF_5A", "FF_5B"]
+    },
+    {
+      "id": "DEPT_6",
+      "number": "6",
+      "color": "#EC4899",
+      "colorName": "Pink",
+      "floorId": "FF",
+      "name": {
+        "en": "Orthodontics and Dentofacial Orthopaedics",
+        "ta": "பல் சீரமைப்பு மற்றும் முக எலும்பு மருத்துவம்",
+        "hi": "ऑर्थोडोंटिक्स और डेंटोफेशियल ऑर्थोपेडिक्स"
+      },
+      "description": {
+        "en": "Braces, clear aligners, bite correction, and jaw alignment therapy.",
+        "ta": "பல் கம்பி (Braces), அலைனர்கள் மற்றும் தாடை சீரமைப்பு சிகிச்சை.",
+        "hi": "ब्रेसेस, अलाइनर और जबड़े के संरेखण का उपचार।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["FF_6A", "FF_6B"]
+    },
+    {
+      "id": "DEPT_7",
+      "number": "7",
+      "color": "#F97316",
+      "colorName": "Orange",
+      "floorId": "SF",
+      "name": {
+        "en": "Conservative Dentistry and Endodontics",
+        "ta": "பல் பாதுகாப்பு மற்றும் வேர் சிகிச்சை (RCT)",
+        "hi": "कंजर्वेटिव डेंटिस्ट्री और एंडोडोंटिक्स"
+      },
+      "description": {
+        "en": "Tooth-colored fillings, root canal treatments (RCT), and restorative care.",
+        "ta": "பல் அடைப்பு, வேர் சிகிச்சை (Root Canal) மற்றும் பல் மறுசீரமைப்பு.",
+        "hi": "दांत भरना, रूट कैनाल उपचार (RCT) और दंत संरक्षण।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["SF_7A", "SF_7B"]
+    },
+    {
+      "id": "DEPT_8",
+      "number": "8",
+      "color": "#22C55E",
+      "colorName": "Light Green",
+      "floorId": "TF",
+      "name": {
+        "en": "Public Health Dentistry",
+        "ta": "பொது சுகாதார பல் மருத்துவம்",
+        "hi": "जन स्वास्थ्य दंत चिकित्सा"
+      },
+      "description": {
+        "en": "Community oral health programs, preventive education, and outreach clinics.",
+        "ta": "சமூக பல் சுகாதாரத் திட்டங்கள் மற்றும் விழிப்புணர்வு சிகிச்சை.",
+        "hi": "सामुदायिक मौखिक स्वास्थ्य कार्यक्रम और निवारक शिक्षा।"
+      },
+      "status": "available",
+      "waitTimeMinutes": null,
+      "statusNote": { "en": "", "ta": "", "hi": "" },
+      "clinics": ["TF_8"]
+    }
+  ],
+  "clinics": [
+    {
+      "id": "GF_1",
+      "code": "1",
+      "deptId": "DEPT_1",
+      "floorId": "GF",
+      "nodeId": "GF_1",
+      "clinicType": "Main Clinic",
+      "name": {
+        "en": "1 — Oral Medicine & Oral Diagnosis",
+        "ta": "1 — வாய் மருத்துவம் மற்றும் நோய் கண்டறிதல்",
+        "hi": "1 — ओरल मेडिसिन और ओरल डायग्नोसिस"
+      }
+    },
+    {
+      "id": "GF_2A",
+      "code": "2A",
+      "deptId": "DEPT_2",
+      "floorId": "GF",
+      "nodeId": "GF_2A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "2A — Periodontology (UG Clinic)",
+        "ta": "2A — ஈறு மருத்துவம் (UG கிளினிக்)",
+        "hi": "2A — पीरियोडोंटोलॉजी (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "GF_2B",
+      "code": "2B",
+      "deptId": "DEPT_2",
+      "floorId": "GF",
+      "nodeId": "GF_2B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "2B — Periodontology (PG Clinic)",
+        "ta": "2B — ஈறு மருத்துவம் (PG கிளினிக்)",
+        "hi": "2B — पीरियोडोंटोलॉजी (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "GF_3A",
+      "code": "3A",
+      "deptId": "DEPT_3",
+      "floorId": "GF",
+      "nodeId": "GF_3A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "3A — Oral & Maxillofacial Surgery (UG Clinic)",
+        "ta": "3A — வாய் மற்றும் தாடை அறுவை (UG கிளினிக்)",
+        "hi": "3A — ओरल सर्जरी (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "GF_3B",
+      "code": "3B",
+      "deptId": "DEPT_3",
+      "floorId": "GF",
+      "nodeId": "GF_3B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "3B — Oral & Maxillofacial Surgery (PG Clinic)",
+        "ta": "3B — வாய் மற்றும் தாடை அறுவை (PG கிளினிக்)",
+        "hi": "3B — ओरल सर्जरी (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_4A",
+      "code": "4A",
+      "deptId": "DEPT_4",
+      "floorId": "FF",
+      "nodeId": "FF_4A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "4A — Prosthodontics (UG Clinic)",
+        "ta": "4A — செயற்கை பல் துறை (UG கிளினிக்)",
+        "hi": "4A — प्रोस्थोडोंटिक्स (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_4B",
+      "code": "4B",
+      "deptId": "DEPT_4",
+      "floorId": "FF",
+      "nodeId": "FF_4B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "4B — Prosthodontics (PG Clinic)",
+        "ta": "4B — செயற்கை பல் துறை (PG கிளினிக்)",
+        "hi": "4B — प्रोस्थोडोंटिक्स (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_5A",
+      "code": "5A",
+      "deptId": "DEPT_5",
+      "floorId": "FF",
+      "nodeId": "FF_5A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "5A — Pediatric Dentistry (UG Clinic)",
+        "ta": "5A — குழந்தைகள் பல் மருத்துவம் (UG கிளினிக்)",
+        "hi": "5A — बाल दंत चिकित्सा (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_5B",
+      "code": "5B",
+      "deptId": "DEPT_5",
+      "floorId": "FF",
+      "nodeId": "FF_5B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "5B — Pediatric Dentistry (PG Clinic)",
+        "ta": "5B — குழந்தைகள் பல் மருத்துவம் (PG கிளினிக்)",
+        "hi": "5B — बाल दंत चिकित्सा (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_6A",
+      "code": "6A",
+      "deptId": "DEPT_6",
+      "floorId": "FF",
+      "nodeId": "FF_6A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "6A — Orthodontics (UG Clinic)",
+        "ta": "6A — பல் சீரமைப்பு (UG கிளினிக்)",
+        "hi": "6A — ऑर्थोडोंटिक्स (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "FF_6B",
+      "code": "6B",
+      "deptId": "DEPT_6",
+      "floorId": "FF",
+      "nodeId": "FF_6B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "6B — Orthodontics (PG Clinic)",
+        "ta": "6B — பல் சீரமைப்பு (PG கிளினிக்)",
+        "hi": "6B — ऑर्थोडोंटिक्स (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "SF_7A",
+      "code": "7A",
+      "deptId": "DEPT_7",
+      "floorId": "SF",
+      "nodeId": "SF_7A",
+      "clinicType": "UG Clinic",
+      "name": {
+        "en": "7A — Conservative & Endodontics (UG Clinic)",
+        "ta": "7A — வேர் சிகிச்சை (UG கிளினிக்)",
+        "hi": "7A — एंडोडोंटिक्स (UG क्लिनिक)"
+      }
+    },
+    {
+      "id": "SF_7B",
+      "code": "7B",
+      "deptId": "DEPT_7",
+      "floorId": "SF",
+      "nodeId": "SF_7B",
+      "clinicType": "PG Clinic",
+      "name": {
+        "en": "7B — Conservative & Endodontics (PG Clinic)",
+        "ta": "7B — வேர் சிகிச்சை (PG கிளினிக்)",
+        "hi": "7B — एंडोडोंटिक्स (PG क्लिनिक)"
+      }
+    },
+    {
+      "id": "TF_8",
+      "code": "8",
+      "deptId": "DEPT_8",
+      "floorId": "TF",
+      "nodeId": "TF_8",
+      "clinicType": "Main Clinic",
+      "name": {
+        "en": "8 — Public Health Dentistry",
+        "ta": "8 — பொது சுகாதார பல் மருத்துவம்",
+        "hi": "8 — जन स्वास्थ्य दंत चिकित्सा"
+      }
+    }
+  ],
+  "nodes": [
+    { "id": "GF_ENTRANCE", "floorId": "GF", "x": 470, "y": 605, "type": "entrance", "available": true, "qrEnabled": true, "name": { "en": "Main Entrance (RVSDCH)", "ta": "பிரதான நுழைவாயில்", "hi": "मुख्य प्रवेश द्वार" } },
+    { "id": "GF_RECEPTION", "floorId": "GF", "x": 310, "y": 605, "type": "reception", "available": true, "qrEnabled": true, "name": { "en": "Reception", "ta": "வரவேற்பறை", "hi": "रिसेप्शन" } },
+    { "id": "GF_WAITING", "floorId": "GF", "x": 680, "y": 605, "type": "landmark", "available": true, "qrEnabled": false, "name": { "en": "Waiting Area", "ta": "காத்திருப்பு பகுதி", "hi": "प्रतीक्षा क्षेत्र" } },
+    { "id": "GF_FOUNTAIN", "floorId": "GF", "x": 470, "y": 505, "type": "landmark", "available": true, "qrEnabled": true, "name": { "en": "Central Fountain", "ta": "நடு நீரூற்று", "hi": "केंद्रीय फव्वारा" } },
+    { "id": "GF_J_WEST", "floorId": "GF", "x": 595, "y": 505, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Fountain East Corridor", "ta": "நீரூற்று கிழக்கு நடைபாதை", "hi": "फव्वारा पूर्व गलियारा" } },
+    { "id": "GF_J_D_LOOP", "floorId": "GF", "x": 720, "y": 505, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "D Block Corridor", "ta": "D பிளாக் நடைபாதை", "hi": "D ब्लॉक गलियारा" } },
+    { "id": "GF_J_CENTER", "floorId": "GF", "x": 470, "y": 435, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "Ground Central Spine", "ta": "தரை தளம் மைய நடைபாதை", "hi": "भूतल केंद्रीय गलियारा" } },
+    { "id": "GF_J_NCENTER", "floorId": "GF", "x": 720, "y": 435, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "D Block Loop Corridor", "ta": "D பிளாக் சுழற்சி நடைபாதை", "hi": "D ब्लॉक लूप गलियारा" } },
+    { "id": "GF_J_2AB", "floorId": "GF", "x": 470, "y": 375, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "C Block (2A / 2B Junction)", "ta": "C பிளாக் (2A / 2B சந்திப்பு)", "hi": "C ब्लॉक (2A / 2B जंक्शन)" } },
+    { "id": "GF_J_REST_M", "floorId": "GF", "x": 470, "y": 318, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom Corridor", "ta": "ஆண்கள் கழிவறை நடைபாதை", "hi": "पुरुष शौचालय गलियारा" } },
+    { "id": "GF_J_LIFT", "floorId": "GF", "x": 470, "y": 275, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Staircase Corridor", "ta": "படிக்கட்டு நடைபாதை", "hi": "सीढ़ी गलियारा" } },
+    { "id": "GF_J_XRAY", "floorId": "GF", "x": 470, "y": 225, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "X-Ray & Lift Lobby", "ta": "எக்ஸ்-ரே & லிப்ட் லாபி", "hi": "एक्स-रे और लिफ्ट लॉबी" } },
+    { "id": "GF_J_ANAT", "floorId": "GF", "x": 470, "y": 150, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Anatomy & 3A Junction", "ta": "உடற்கூறியல் & 3A சந்திப்பு", "hi": "एनाटॉमी और 3A जंक्शन" } },
+    { "id": "GF_J_NORTH", "floorId": "GF", "x": 470, "y": 62, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North End Corridor", "ta": "வடக்கு முனை நடைபாதை", "hi": "उत्तरी छोर गलियारा" } },
+
+    { "id": "GF_RESTROOM_M", "floorId": "GF", "x": 430, "y": 318, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom (GF)", "ta": "ஆண்கள் கழிவறை (தரை தளம்)", "hi": "पुरुष शौचालय (भूतल)" } },
+    { "id": "GF_STAIRS", "floorId": "GF", "x": 445, "y": 275, "type": "staircase", "available": true, "qrEnabled": true, "name": { "en": "Way to First Floor (Stairs)", "ta": "முதல் தளத்திற்கு படிக்கட்டு", "hi": "पहली मंजिल की सीढ़ी" } },
+    { "id": "GF_LIFT", "floorId": "GF", "x": 505, "y": 225, "type": "lift", "available": true, "qrEnabled": true, "name": { "en": "Lift (Ground Floor)", "ta": "லிப்ட் (தரை தளம்)", "hi": "लिफ्ट (भूतल)" } },
+    { "id": "GF_RESTROOM_F", "floorId": "GF", "x": 420, "y": 62, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom (GF)", "ta": "பெண்கள் கழிவறை (தரை தளம்)", "hi": "महिला शौचालय (भूतल)" } },
+
+    { "id": "GF_1", "floorId": "GF", "x": 785, "y": 505, "type": "department", "deptId": "DEPT_1", "available": true, "qrEnabled": true, "name": { "en": "Dept 1 — Oral Medicine & Diagnosis (D Block)", "ta": "துறை 1 — வாய் மருத்துவம் (D பிளாக்)", "hi": "विभाग 1 — ओरल मेडिसिन (D ब्लॉक)" } },
+    { "id": "GF_2A", "floorId": "GF", "x": 430, "y": 375, "type": "department", "deptId": "DEPT_2", "available": true, "qrEnabled": true, "name": { "en": "Dept 2A — Periodontology UG (C Block)", "ta": "துறை 2A — ஈறு மருத்துவம் (UG)", "hi": "विभाग 2A — पीरियोडोंटोलॉजी (UG)" } },
+    { "id": "GF_2B", "floorId": "GF", "x": 510, "y": 375, "type": "department", "deptId": "DEPT_2", "available": true, "qrEnabled": true, "name": { "en": "Dept 2B — Periodontology PG", "ta": "துறை 2B — ஈறு மருத்துவம் (PG)", "hi": "विभाग 2B — पीरियोडोंटोलॉजी (PG)" } },
+    { "id": "GF_3A", "floorId": "GF", "x": 505, "y": 150, "type": "department", "deptId": "DEPT_3", "available": true, "qrEnabled": true, "name": { "en": "Dept 3A — Oral Surgery (UG)", "ta": "துறை 3A — வாய் அறுவை (UG)", "hi": "विभाग 3A — ओरल सर्जरी (UG)" } },
+    { "id": "GF_3B", "floorId": "GF", "x": 685, "y": 62, "type": "department", "deptId": "DEPT_3", "available": true, "qrEnabled": true, "name": { "en": "Dept 3B — Oral Surgery (PG)", "ta": "துறை 3B — வாய் அறுவை (PG)", "hi": "विभाग 3B — ओरल सर्जरी (PG)" } },
+    { "id": "GF_XRAY", "floorId": "GF", "x": 410, "y": 225, "type": "facility", "available": true, "qrEnabled": true, "name": { "en": "X-Ray & Imaging", "ta": "எக்ஸ்-ரே பிரிவு", "hi": "एक्स-रे और इमेजिंग" } },
+    { "id": "GF_ANATOMY", "floorId": "GF", "x": 330, "y": 150, "type": "facility", "available": true, "qrEnabled": false, "name": { "en": "Anatomy", "ta": "உடற்கூறியல்", "hi": "एनाटॉमी" } },
+    { "id": "GF_IMPLANT", "floorId": "GF", "x": 215, "y": 505, "type": "facility", "available": true, "qrEnabled": true, "name": { "en": "Implant (Elite Centre) (B Block)", "ta": "இம்பிளாண்ட் மையம் (B பிளாக்)", "hi": "इम्प्लांट सेंटर (B ब्लॉक)" } },
+
+    { "id": "FF_J_CENTER", "floorId": "FF", "x": 500, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "First Floor Central Corridor", "ta": "முதல் தளம் மைய நடைபாதை", "hi": "पहली मंजिल केंद्रीय गलियारा" } },
+    { "id": "FF_J_LIFT", "floorId": "FF", "x": 500, "y": 265, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "First Floor Lift Lobby", "ta": "முதல் தளம் லிப்ட் லாபி", "hi": "पहली मंजिल लिफ्ट लॉबी" } },
+    { "id": "FF_LIFT", "floorId": "FF", "x": 450, "y": 265, "type": "lift", "available": true, "qrEnabled": true, "name": { "en": "Lift (First Floor)", "ta": "லிப்ட் (முதல் தளம்)", "hi": "लिफ्ट (पहली मंजिल)" } },
+    { "id": "FF_STAIRS", "floorId": "FF", "x": 550, "y": 265, "type": "staircase", "available": true, "qrEnabled": true, "name": { "en": "Staircase (First Floor)", "ta": "படிக்கட்டு (முதல் தளம்)", "hi": "सीढ़ी (पहली मंजिल)" } },
+    { "id": "FF_J_NCENTER", "floorId": "FF", "x": 500, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North Corridor (1F)", "ta": "வடக்கு நடைபாதை (1F)", "hi": "उत्तरी गलियारा (1F)" } },
+    { "id": "FF_J_NW_DOOR", "floorId": "FF", "x": 330, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 5A Corridor", "ta": "துறை 5A நடைபாதை", "hi": "विभाग 5A गलियारा" } },
+    { "id": "FF_J_NE_DOOR", "floorId": "FF", "x": 670, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 5B Corridor", "ta": "துறை 5B நடைபாதை", "hi": "विभाग 5B गलियारा" } },
+    { "id": "FF_J_REST_F", "floorId": "FF", "x": 458, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom Corridor (1F)", "ta": "பெண்கள் கழிவறை நடைபாதை (1F)", "hi": "महिला शौचालय गलियारा (1F)" } },
+    { "id": "FF_J_REST_M", "floorId": "FF", "x": 542, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom Corridor (1F)", "ta": "ஆண்கள் கழிவறை நடைபாதை (1F)", "hi": "पुरुष शौचालय गलियारा (1F)" } },
+    { "id": "FF_RESTROOM_F", "floorId": "FF", "x": 458, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom (1F)", "ta": "பெண்கள் கழிவறை (1F)", "hi": "महिला शौचालय (1F)" } },
+    { "id": "FF_RESTROOM_M", "floorId": "FF", "x": 542, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom (1F)", "ta": "ஆண்கள் கழிவறை (1F)", "hi": "पुरुष शौचालय (1F)" } },
+    { "id": "FF_J_WEST", "floorId": "FF", "x": 270, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "West Wing Junction (1F)", "ta": "மேற்குப் பிரிவு சந்திப்பு (1F)", "hi": "पश्चिम विंग जंक्शन (1F)" } },
+    { "id": "FF_J_NW", "floorId": "FF", "x": 270, "y": 220, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 4A Corridor", "ta": "துறை 4A நடைபாதை", "hi": "विभाग 4A गलियारा" } },
+    { "id": "FF_J_NW_TOP", "floorId": "FF", "x": 270, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North-West Corner (1F)", "ta": "வடமேற்கு மூலை (1F)", "hi": "उत्तर-पश्चिम कोना (1F)" } },
+    { "id": "FF_J_SW", "floorId": "FF", "x": 270, "y": 460, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 4B Corridor", "ta": "துறை 4B நடைபாதை", "hi": "विभाग 4B गलियारा" } },
+    { "id": "FF_J_EAST", "floorId": "FF", "x": 730, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "East Wing Junction (1F)", "ta": "கிழக்குப் பிரிவு சந்திப்பு (1F)", "hi": "पूर्व विंग जंक्शन (1F)" } },
+    { "id": "FF_J_NE", "floorId": "FF", "x": 730, "y": 220, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 6A Corridor", "ta": "துறை 6A நடைபாதை", "hi": "विभाग 6A गलियारा" } },
+    { "id": "FF_J_NE_TOP", "floorId": "FF", "x": 730, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North-East Corner (1F)", "ta": "வடகிழக்கு மூலை (1F)", "hi": "उत्तर-पूर्व कोना (1F)" } },
+    { "id": "FF_J_SE", "floorId": "FF", "x": 730, "y": 460, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 6B Corridor", "ta": "துறை 6B நடைபாதை", "hi": "विभाग 6B गलियारा" } },
+
+    { "id": "FF_4A", "floorId": "FF", "x": 225, "y": 220, "type": "department", "deptId": "DEPT_4", "available": true, "qrEnabled": true, "name": { "en": "Dept 4A — Prosthodontics (UG)", "ta": "துறை 4A — செயற்கை பல் (UG)", "hi": "विभाग 4A — प्रोस्थोडोंटिक्स (UG)" } },
+    { "id": "FF_4B", "floorId": "FF", "x": 225, "y": 460, "type": "department", "deptId": "DEPT_4", "available": true, "qrEnabled": true, "name": { "en": "Dept 4B — Prosthodontics (PG)", "ta": "துறை 4B — செயற்கை பல் (PG)", "hi": "विभाग 4B — प्रोस्थोडोंटिक्स (PG)" } },
+    { "id": "FF_5A", "floorId": "FF", "x": 330, "y": 155, "type": "department", "deptId": "DEPT_5", "available": true, "qrEnabled": true, "name": { "en": "Dept 5A — Pediatric Dentistry (UG)", "ta": "துறை 5A — குழந்தைகள் பல் (UG)", "hi": "विभाग 5A — बाल दंत (UG)" } },
+    { "id": "FF_5B", "floorId": "FF", "x": 670, "y": 155, "type": "department", "deptId": "DEPT_5", "available": true, "qrEnabled": true, "name": { "en": "Dept 5B — Pediatric Dentistry (PG)", "ta": "துறை 5B — குழந்தைகள் பல் (PG)", "hi": "विभाग 5B — बाल दंत (PG)" } },
+    { "id": "FF_6A", "floorId": "FF", "x": 775, "y": 220, "type": "department", "deptId": "DEPT_6", "available": true, "qrEnabled": true, "name": { "en": "Dept 6A — Orthodontics (UG)", "ta": "துறை 6A — பல் சீரமைப்பு (UG)", "hi": "विभाग 6A — ऑर्थोडोंटिक्स (UG)" } },
+    { "id": "FF_6B", "floorId": "FF", "x": 775, "y": 460, "type": "department", "deptId": "DEPT_6", "available": true, "qrEnabled": true, "name": { "en": "Dept 6B — Orthodontics (PG)", "ta": "துறை 6B — பல் சீரமைப்பு (PG)", "hi": "विभाग 6B — ऑर्थोडोंटिक्स (PG)" } },
+
+    { "id": "SF_J_CENTER", "floorId": "SF", "x": 500, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "Second Floor Central Corridor", "ta": "இரண்டாம் தளம் மைய நடைபாதை", "hi": "दूसरी मंजिल केंद्रीय गलियारा" } },
+    { "id": "SF_J_LIFT", "floorId": "SF", "x": 500, "y": 265, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Second Floor Lift Lobby", "ta": "இரண்டாம் தளம் லிப்ட் லாபி", "hi": "दूसरी मंजिल लिफ्ट लॉबी" } },
+    { "id": "SF_LIFT", "floorId": "SF", "x": 450, "y": 265, "type": "lift", "available": true, "qrEnabled": true, "name": { "en": "Lift (Second Floor)", "ta": "லிப்ட் (இரண்டாம் தளம்)", "hi": "लिफ्ट (दूसरी मंजिल)" } },
+    { "id": "SF_STAIRS", "floorId": "SF", "x": 550, "y": 265, "type": "staircase", "available": true, "qrEnabled": true, "name": { "en": "Staircase (Second Floor)", "ta": "படிக்கட்டு (இரண்டாம் தளம்)", "hi": "सीढ़ी (दूसरी मंजिल)" } },
+    { "id": "SF_J_NCENTER", "floorId": "SF", "x": 500, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North Corridor (2F)", "ta": "வடக்கு நடைபாதை (2F)", "hi": "उत्तरी गलियारा (2F)" } },
+    { "id": "SF_J_REST_F", "floorId": "SF", "x": 458, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom Corridor (2F)", "ta": "பெண்கள் கழிவறை நடைபாதை (2F)", "hi": "महिला शौचालय गलियारा (2F)" } },
+    { "id": "SF_J_REST_M", "floorId": "SF", "x": 542, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom Corridor (2F)", "ta": "ஆண்கள் கழிவறை நடைபாதை (2F)", "hi": "पुरुष शौचालय गलियारा (2F)" } },
+    { "id": "SF_RESTROOM_F", "floorId": "SF", "x": 458, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom (2F)", "ta": "பெண்கள் கழிவறை (2F)", "hi": "महिला शौचालय (2F)" } },
+    { "id": "SF_RESTROOM_M", "floorId": "SF", "x": 542, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom (2F)", "ta": "ஆண்கள் கழிவறை (2F)", "hi": "पुरुष शौचालय (2F)" } },
+    { "id": "SF_J_WEST", "floorId": "SF", "x": 270, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "West Wing Junction (2F)", "ta": "மேற்குப் பிரிவு சந்திப்பு (2F)", "hi": "पश्चिम विंग जंक्शन (2F)" } },
+    { "id": "SF_J_NW", "floorId": "SF", "x": 270, "y": 220, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 7A Corridor", "ta": "துறை 7A நடைபாதை", "hi": "विभाग 7A गलियारा" } },
+    { "id": "SF_J_SW", "floorId": "SF", "x": 270, "y": 460, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 7B Corridor", "ta": "துறை 7B நடைபாதை", "hi": "विभाग 7B गलियारा" } },
+    { "id": "SF_J_EAST", "floorId": "SF", "x": 730, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "Auditorium Corridor", "ta": "கலையரங்க நடைபாதை", "hi": "सभागार गलियारा" } },
+
+    { "id": "SF_7A", "floorId": "SF", "x": 225, "y": 220, "type": "department", "deptId": "DEPT_7", "available": true, "qrEnabled": true, "name": { "en": "Dept 7A — Endodontics (UG)", "ta": "துறை 7A — வேர் சிகிச்சை (UG)", "hi": "विभाग 7A — एंडोडोंटिक्स (UG)" } },
+    { "id": "SF_7B", "floorId": "SF", "x": 225, "y": 460, "type": "department", "deptId": "DEPT_7", "available": true, "qrEnabled": true, "name": { "en": "Dept 7B — Endodontics (PG)", "ta": "துறை 7B — வேர் சிகிச்சை (PG)", "hi": "विभाग 7B — एंडोडोंटिक्स (PG)" } },
+    { "id": "SF_AUDITORIUM", "floorId": "SF", "x": 775, "y": 340, "type": "facility", "available": true, "qrEnabled": true, "name": { "en": "Auditorium", "ta": "கலையரங்கம்", "hi": "सभागार (Auditorium)" } },
+
+    { "id": "TF_J_CENTER", "floorId": "TF", "x": 500, "y": 340, "type": "junction", "available": true, "qrEnabled": true, "name": { "en": "Third Floor Central Corridor", "ta": "மூன்றாம் தளம் மைய நடைபாதை", "hi": "तीसरी मंजिल केंद्रीय गलियारा" } },
+    { "id": "TF_J_LIFT", "floorId": "TF", "x": 500, "y": 265, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Third Floor Lift Lobby", "ta": "மூன்றாம் தளம் லிப்ட் லாபி", "hi": "तीसरी मंजिल लिफ्ट लॉबी" } },
+    { "id": "TF_LIFT", "floorId": "TF", "x": 450, "y": 265, "type": "lift", "available": true, "qrEnabled": true, "name": { "en": "Lift (Third Floor)", "ta": "லிப்ட் (மூன்றாம் தளம்)", "hi": "लिफ्ट (तीसरी मंजिल)" } },
+    { "id": "TF_STAIRS", "floorId": "TF", "x": 550, "y": 265, "type": "staircase", "available": true, "qrEnabled": true, "name": { "en": "Staircase (Third Floor)", "ta": "படிக்கட்டு (மூன்றாம் தளம்)", "hi": "सीढ़ी (तीसरी मंजिल)" } },
+    { "id": "TF_J_NCENTER", "floorId": "TF", "x": 500, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "North Corridor (3F)", "ta": "வடக்கு நடைபாதை (3F)", "hi": "उत्तरी गलियारा (3F)" } },
+    { "id": "TF_J_REST_F", "floorId": "TF", "x": 458, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom Corridor (3F)", "ta": "பெண்கள் கழிவறை நடைபாதை (3F)", "hi": "महिला शौचालय गलियारा (3F)" } },
+    { "id": "TF_J_REST_M", "floorId": "TF", "x": 542, "y": 190, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom Corridor (3F)", "ta": "ஆண்கள் கழிவறை நடைபாதை (3F)", "hi": "पुरुष शौचालय गलियारा (3F)" } },
+    { "id": "TF_RESTROOM_F", "floorId": "TF", "x": 458, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Female Restroom (3F)", "ta": "பெண்கள் கழிவறை (3F)", "hi": "महिला शौचालय (3F)" } },
+    { "id": "TF_RESTROOM_M", "floorId": "TF", "x": 542, "y": 145, "type": "restroom", "available": true, "qrEnabled": false, "name": { "en": "Male Restroom (3F)", "ta": "ஆண்கள் கழிவறை (3F)", "hi": "पुरुष शौचालय (3F)" } },
+    { "id": "TF_J_WEST", "floorId": "TF", "x": 270, "y": 340, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Dept 8 Corridor", "ta": "துறை 8 நடைபாதை", "hi": "विभाग 8 गलियारा" } },
+    { "id": "TF_J_EAST", "floorId": "TF", "x": 730, "y": 340, "type": "junction", "available": true, "qrEnabled": false, "name": { "en": "Terrace Corridor", "ta": "மொட்டை மாடி நடைபாதை", "hi": "टेरेस गलियारा" } },
+
+    { "id": "TF_8", "floorId": "TF", "x": 225, "y": 340, "type": "department", "deptId": "DEPT_8", "available": true, "qrEnabled": true, "name": { "en": "Dept 8 — Public Health Dentistry", "ta": "துறை 8 — பொது சுகாதார பல் மருத்துவம்", "hi": "विभाग 8 — जन स्वास्थ्य दंत चिकित्सा" } },
+    { "id": "TF_TERRACE", "floorId": "TF", "x": 775, "y": 340, "type": "facility", "available": true, "qrEnabled": false, "name": { "en": "Terrace", "ta": "மொட்டை மாடி", "hi": "टेरेस (Terrace)" } }
+  ],
+  "edges": [
+    { "id": "E_GF_1", "from": "GF_ENTRANCE", "to": "GF_RECEPTION", "weight": 160, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_2", "from": "GF_ENTRANCE", "to": "GF_WAITING", "weight": 210, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_3", "from": "GF_ENTRANCE", "to": "GF_FOUNTAIN", "weight": 100, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_4", "from": "GF_FOUNTAIN", "to": "GF_IMPLANT", "weight": 255, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_19", "from": "GF_FOUNTAIN", "to": "GF_J_WEST", "weight": 125, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_5", "from": "GF_J_WEST", "to": "GF_J_D_LOOP", "weight": 125, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_6", "from": "GF_J_D_LOOP", "to": "GF_1", "weight": 65, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_7", "from": "GF_FOUNTAIN", "to": "GF_J_CENTER", "weight": 70, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_8", "from": "GF_J_CENTER", "to": "GF_J_NCENTER", "weight": 250, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_9", "from": "GF_J_NCENTER", "to": "GF_J_D_LOOP", "weight": 70, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_10", "from": "GF_J_CENTER", "to": "GF_J_2AB", "weight": 60, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_11", "from": "GF_J_2AB", "to": "GF_2A", "weight": 40, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_12", "from": "GF_J_2AB", "to": "GF_2B", "weight": 40, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_13", "from": "GF_J_2AB", "to": "GF_J_REST_M", "weight": 57, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_14", "from": "GF_J_REST_M", "to": "GF_RESTROOM_M", "weight": 40, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_15", "from": "GF_J_REST_M", "to": "GF_J_LIFT", "weight": 43, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_16", "from": "GF_J_LIFT", "to": "GF_STAIRS", "weight": 25, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_17", "from": "GF_J_LIFT", "to": "GF_J_XRAY", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_18", "from": "GF_J_XRAY", "to": "GF_XRAY", "weight": 60, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_20", "from": "GF_J_XRAY", "to": "GF_LIFT", "weight": 35, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_21", "from": "GF_J_XRAY", "to": "GF_J_ANAT", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_22", "from": "GF_J_ANAT", "to": "GF_ANATOMY", "weight": 140, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_23", "from": "GF_J_ANAT", "to": "GF_3A", "weight": 35, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_24", "from": "GF_J_ANAT", "to": "GF_J_NORTH", "weight": 88, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_25", "from": "GF_J_NORTH", "to": "GF_RESTROOM_F", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_GF_26", "from": "GF_J_NORTH", "to": "GF_3B", "weight": 215, "type": "corridor", "accessible": true, "available": true },
+
+    { "id": "E_FF_1", "from": "FF_J_CENTER", "to": "FF_J_LIFT", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_2", "from": "FF_J_LIFT", "to": "FF_LIFT", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_3", "from": "FF_J_LIFT", "to": "FF_STAIRS", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_4", "from": "FF_J_LIFT", "to": "FF_J_NCENTER", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_5", "from": "FF_J_NCENTER", "to": "FF_J_REST_F", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_6", "from": "FF_J_REST_F", "to": "FF_RESTROOM_F", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_7", "from": "FF_J_NCENTER", "to": "FF_J_REST_M", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_8", "from": "FF_J_REST_M", "to": "FF_RESTROOM_M", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_9", "from": "FF_J_REST_F", "to": "FF_J_NW_DOOR", "weight": 128, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_10", "from": "FF_J_NW_DOOR", "to": "FF_5A", "weight": 35, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_11", "from": "FF_J_NW_DOOR", "to": "FF_J_NW_TOP", "weight": 60, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_12", "from": "FF_J_REST_M", "to": "FF_J_NE_DOOR", "weight": 128, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_13", "from": "FF_J_NE_DOOR", "to": "FF_5B", "weight": 35, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_14", "from": "FF_J_NE_DOOR", "to": "FF_J_NE_TOP", "weight": 60, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_15", "from": "FF_J_CENTER", "to": "FF_J_WEST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_16", "from": "FF_J_WEST", "to": "FF_J_NW", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_17", "from": "FF_J_NW", "to": "FF_J_NW_TOP", "weight": 30, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_18", "from": "FF_J_NW", "to": "FF_4A", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_19", "from": "FF_J_WEST", "to": "FF_J_SW", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_20", "from": "FF_J_SW", "to": "FF_4B", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_21", "from": "FF_J_CENTER", "to": "FF_J_EAST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_22", "from": "FF_J_EAST", "to": "FF_J_NE", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_23", "from": "FF_J_NE", "to": "FF_J_NE_TOP", "weight": 30, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_24", "from": "FF_J_NE", "to": "FF_6A", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_25", "from": "FF_J_EAST", "to": "FF_J_SE", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_FF_26", "from": "FF_J_SE", "to": "FF_6B", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+
+    { "id": "E_SF_1", "from": "SF_J_CENTER", "to": "SF_J_LIFT", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_2", "from": "SF_J_LIFT", "to": "SF_LIFT", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_3", "from": "SF_J_LIFT", "to": "SF_STAIRS", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_4", "from": "SF_J_LIFT", "to": "SF_J_NCENTER", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_5", "from": "SF_J_NCENTER", "to": "SF_J_REST_F", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_6", "from": "SF_J_REST_F", "to": "SF_RESTROOM_F", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_7", "from": "SF_J_NCENTER", "to": "SF_J_REST_M", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_8", "from": "SF_J_REST_M", "to": "SF_RESTROOM_M", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_9", "from": "SF_J_CENTER", "to": "SF_J_WEST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_10", "from": "SF_J_WEST", "to": "SF_J_NW", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_11", "from": "SF_J_NW", "to": "SF_7A", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_12", "from": "SF_J_WEST", "to": "SF_J_SW", "weight": 120, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_13", "from": "SF_J_SW", "to": "SF_7B", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_14", "from": "SF_J_CENTER", "to": "SF_J_EAST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_SF_15", "from": "SF_J_EAST", "to": "SF_AUDITORIUM", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+
+    { "id": "E_TF_1", "from": "TF_J_CENTER", "to": "TF_J_LIFT", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_2", "from": "TF_J_LIFT", "to": "TF_LIFT", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_3", "from": "TF_J_LIFT", "to": "TF_STAIRS", "weight": 50, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_4", "from": "TF_J_LIFT", "to": "TF_J_NCENTER", "weight": 75, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_5", "from": "TF_J_NCENTER", "to": "TF_J_REST_F", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_6", "from": "TF_J_REST_F", "to": "TF_RESTROOM_F", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_7", "from": "TF_J_NCENTER", "to": "TF_J_REST_M", "weight": 42, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_8", "from": "TF_J_REST_M", "to": "TF_RESTROOM_M", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_9", "from": "TF_J_CENTER", "to": "TF_J_WEST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_10", "from": "TF_J_WEST", "to": "TF_8", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_11", "from": "TF_J_CENTER", "to": "TF_J_EAST", "weight": 230, "type": "corridor", "accessible": true, "available": true },
+    { "id": "E_TF_12", "from": "TF_J_EAST", "to": "TF_TERRACE", "weight": 45, "type": "corridor", "accessible": true, "available": true },
+
+    { "id": "E_V_LIFT_G_1", "from": "GF_LIFT", "to": "FF_LIFT", "weight": 120, "type": "lift", "accessible": true, "available": true },
+    { "id": "E_V_LIFT_1_2", "from": "FF_LIFT", "to": "SF_LIFT", "weight": 120, "type": "lift", "accessible": true, "available": true },
+    { "id": "E_V_LIFT_2_3", "from": "SF_LIFT", "to": "TF_LIFT", "weight": 120, "type": "lift", "accessible": true, "available": true },
+
+    { "id": "E_V_STAIR_G_1", "from": "GF_STAIRS", "to": "FF_STAIRS", "weight": 150, "type": "staircase", "accessible": false, "available": true },
+    { "id": "E_V_STAIR_1_2", "from": "FF_STAIRS", "to": "SF_STAIRS", "weight": 150, "type": "staircase", "accessible": false, "available": true },
+    { "id": "E_V_STAIR_2_3", "from": "SF_STAIRS", "to": "TF_STAIRS", "weight": 150, "type": "staircase", "accessible": false, "available": true }
+  ],
+  "rooms": [
+    { "id": "R_GF_RECEPTION", "floorId": "GF", "nodeId": "GF_RECEPTION", "x": 85, "y": 585, "w": 225, "h": 55, "code": "REC", "label": "Reception", "door": { "x": 310, "y": 605 }, "kind": "reception" },
+    { "id": "R_GF_WAITING", "floorId": "GF", "nodeId": "GF_WAITING", "x": 680, "y": 585, "w": 240, "h": 55, "code": "WAIT", "label": "Waiting Area", "door": { "x": 680, "y": 605 }, "kind": "landmark" },
+    { "id": "R_GF_IMPLANT", "floorId": "GF", "nodeId": "GF_IMPLANT", "x": 45, "y": 465, "w": 170, "h": 80, "code": "IMP", "label": "Implant", "sublabel": "(Elite Centre)", "door": { "x": 215, "y": 505 }, "kind": "facility" },
+    { "id": "R_GF_1", "floorId": "GF", "nodeId": "GF_1", "deptId": "DEPT_1", "x": 785, "y": 450, "w": 165, "h": 110, "code": "1", "label": "Oral Medicine", "sublabel": "D Block", "door": { "x": 785, "y": 505 } },
+    { "id": "R_GF_2A", "floorId": "GF", "nodeId": "GF_2A", "deptId": "DEPT_2", "x": 295, "y": 345, "w": 135, "h": 60, "code": "2a", "label": "Periodontology", "sublabel": "UG • C Block", "door": { "x": 430, "y": 375 } },
+    { "id": "R_GF_2B", "floorId": "GF", "nodeId": "GF_2B", "deptId": "DEPT_2", "x": 510, "y": 345, "w": 135, "h": 60, "code": "2b", "label": "Periodontology", "sublabel": "PG Clinic", "door": { "x": 510, "y": 375 } },
+    { "id": "R_GF_REST_M", "floorId": "GF", "nodeId": "GF_RESTROOM_M", "x": 315, "y": 296, "w": 115, "h": 42, "code": "WC-M", "label": "Male Restroom", "door": { "x": 430, "y": 318 }, "kind": "restroom" },
+    { "id": "R_GF_STAIRS", "floorId": "GF", "nodeId": "GF_STAIRS", "x": 375, "y": 255, "w": 70, "h": 38, "code": "STAIR", "label": "To 1st Floor", "door": { "x": 445, "y": 275 }, "kind": "staircase" },
+    { "id": "R_GF_XRAY", "floorId": "GF", "nodeId": "GF_XRAY", "x": 280, "y": 205, "w": 130, "h": 42, "code": "X-Ray", "label": "X-Ray", "door": { "x": 410, "y": 225 }, "kind": "facility" },
+    { "id": "R_GF_LIFT", "floorId": "GF", "nodeId": "GF_LIFT", "x": 505, "y": 205, "w": 100, "h": 42, "code": "LIFT", "label": "Lift", "door": { "x": 505, "y": 225 }, "kind": "lift" },
+    { "id": "R_GF_ANATOMY", "floorId": "GF", "nodeId": "GF_ANATOMY", "x": 140, "y": 125, "w": 190, "h": 50, "code": "ANAT", "label": "Anatomy", "door": { "x": 330, "y": 150 }, "kind": "facility" },
+    { "id": "R_GF_3A", "floorId": "GF", "nodeId": "GF_3A", "deptId": "DEPT_3", "x": 505, "y": 132, "w": 220, "h": 58, "code": "3a", "label": "Oral Surgery UG", "door": { "x": 505, "y": 150 } },
+    { "id": "R_GF_WAITING_N", "floorId": "GF", "nodeId": "GF_3A", "x": 505, "y": 90, "w": 195, "h": 38, "code": "WAIT", "label": "Waiting Area", "kind": "landmark" },
+    { "id": "R_GF_REST_F", "floorId": "GF", "nodeId": "GF_RESTROOM_F", "x": 285, "y": 38, "w": 135, "h": 46, "code": "WC-F", "label": "Female Restroom", "door": { "x": 420, "y": 62 }, "kind": "restroom" },
+    { "id": "R_GF_3B", "floorId": "GF", "nodeId": "GF_3B", "deptId": "DEPT_3", "x": 685, "y": 38, "w": 150, "h": 52, "code": "3b", "label": "Oral Surgery PG", "door": { "x": 685, "y": 62 } },
+
+    { "id": "R_FF_4A", "floorId": "FF", "nodeId": "FF_4A", "deptId": "DEPT_4", "x": 55, "y": 130, "w": 170, "h": 170, "code": "4A", "label": "Prosthodontics", "sublabel": "UG Clinic", "door": { "x": 225, "y": 220 } },
+    { "id": "R_FF_4B", "floorId": "FF", "nodeId": "FF_4B", "deptId": "DEPT_4", "x": 55, "y": 380, "w": 170, "h": 190, "code": "4B", "label": "Prosthodontics", "sublabel": "PG Clinic", "door": { "x": 225, "y": 460 } },
+    { "id": "R_FF_5A", "floorId": "FF", "nodeId": "FF_5A", "deptId": "DEPT_5", "x": 250, "y": 55, "w": 155, "h": 100, "code": "5A", "label": "Pediatric", "sublabel": "UG Clinic", "door": { "x": 330, "y": 155 } },
+    { "id": "R_FF_5B", "floorId": "FF", "nodeId": "FF_5B", "deptId": "DEPT_5", "x": 595, "y": 55, "w": 155, "h": 100, "code": "5B", "label": "Pediatric", "sublabel": "PG Clinic", "door": { "x": 670, "y": 155 } },
+    { "id": "R_FF_REST_F", "floorId": "FF", "nodeId": "FF_RESTROOM_F", "x": 420, "y": 55, "w": 75, "h": 90, "code": "WC-F", "label": "Female", "door": { "x": 458, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_FF_REST_M", "floorId": "FF", "nodeId": "FF_RESTROOM_M", "x": 505, "y": 55, "w": 75, "h": 90, "code": "WC-M", "label": "Male", "door": { "x": 542, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_FF_6A", "floorId": "FF", "nodeId": "FF_6A", "deptId": "DEPT_6", "x": 775, "y": 130, "w": 170, "h": 170, "code": "6A", "label": "Orthodontics", "sublabel": "UG Clinic", "door": { "x": 775, "y": 220 } },
+    { "id": "R_FF_6B", "floorId": "FF", "nodeId": "FF_6B", "deptId": "DEPT_6", "x": 775, "y": 380, "w": 170, "h": 190, "code": "6B", "label": "Orthodontics", "sublabel": "PG Clinic", "door": { "x": 775, "y": 460 } },
+    { "id": "R_FF_LIFT", "floorId": "FF", "nodeId": "FF_LIFT", "x": 415, "y": 230, "w": 70, "h": 70, "code": "LIFT", "label": "Lift", "kind": "lift" },
+    { "id": "R_FF_STAIRS", "floorId": "FF", "nodeId": "FF_STAIRS", "x": 515, "y": 230, "w": 70, "h": 70, "code": "STAIR", "label": "Stairs", "kind": "staircase" },
+
+    { "id": "R_SF_7A", "floorId": "SF", "nodeId": "SF_7A", "deptId": "DEPT_7", "x": 55, "y": 130, "w": 170, "h": 170, "code": "7A", "label": "Endodontics", "sublabel": "UG Clinic", "door": { "x": 225, "y": 220 } },
+    { "id": "R_SF_7B", "floorId": "SF", "nodeId": "SF_7B", "deptId": "DEPT_7", "x": 55, "y": 380, "w": 170, "h": 190, "code": "7B", "label": "Endodontics", "sublabel": "PG Clinic", "door": { "x": 225, "y": 460 } },
+    { "id": "R_SF_REST_F", "floorId": "SF", "nodeId": "SF_RESTROOM_F", "x": 420, "y": 55, "w": 75, "h": 90, "code": "WC-F", "label": "Female", "door": { "x": 458, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_SF_REST_M", "floorId": "SF", "nodeId": "SF_RESTROOM_M", "x": 505, "y": 55, "w": 75, "h": 90, "code": "WC-M", "label": "Male", "door": { "x": 542, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_SF_AUD", "floorId": "SF", "nodeId": "SF_AUDITORIUM", "x": 775, "y": 130, "w": 170, "h": 440, "code": "AUD", "label": "Auditorium", "sublabel": "Verify Location", "door": { "x": 775, "y": 340 }, "kind": "facility", "unverified": true },
+    { "id": "R_SF_LIFT", "floorId": "SF", "nodeId": "SF_LIFT", "x": 415, "y": 230, "w": 70, "h": 70, "code": "LIFT", "label": "Lift", "kind": "lift" },
+    { "id": "R_SF_STAIRS", "floorId": "SF", "nodeId": "SF_STAIRS", "x": 515, "y": 230, "w": 70, "h": 70, "code": "STAIR", "label": "Stairs", "kind": "staircase" },
+
+    { "id": "R_TF_8", "floorId": "TF", "nodeId": "TF_8", "deptId": "DEPT_8", "x": 55, "y": 130, "w": 170, "h": 440, "code": "8", "label": "Public Health", "sublabel": "Dentistry", "door": { "x": 225, "y": 340 } },
+    { "id": "R_TF_REST_F", "floorId": "TF", "nodeId": "TF_RESTROOM_F", "x": 420, "y": 55, "w": 75, "h": 90, "code": "WC-F", "label": "Female", "door": { "x": 458, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_TF_REST_M", "floorId": "TF", "nodeId": "TF_RESTROOM_M", "x": 505, "y": 55, "w": 75, "h": 90, "code": "WC-M", "label": "Male", "door": { "x": 542, "y": 145 }, "kind": "restroom", "unverified": true },
+    { "id": "R_TF_TERRACE", "floorId": "TF", "nodeId": "TF_TERRACE", "x": 775, "y": 130, "w": 170, "h": 440, "code": "TER", "label": "Terrace", "sublabel": "Verify Location", "door": { "x": 775, "y": 340 }, "kind": "facility", "unverified": true },
+    { "id": "R_TF_LIFT", "floorId": "TF", "nodeId": "TF_LIFT", "x": 415, "y": 230, "w": 70, "h": 70, "code": "LIFT", "label": "Lift", "kind": "lift" },
+    { "id": "R_TF_STAIRS", "floorId": "TF", "nodeId": "TF_STAIRS", "x": 515, "y": 230, "w": 70, "h": 70, "code": "STAIR", "label": "Stairs", "kind": "staircase" }
+  ],
+  "announcements": [
+    {
+      "id": "ANN_1",
+      "active": true,
+      "severity": "warning",
+      "title": {
+        "en": "Department 5 (Pediatric Dentistry) Notice",
+        "ta": "துறை 5 (குழந்தைகள் பல் மருத்துவம்) அறிவிப்பு",
+        "hi": "विभाग 5 (बाल दंत चिकित्सा) सूचना"
+      },
+      "message": {
+        "en": "Department 5A is currently under morning inspection. Expected waiting time is 20 minutes.",
+        "ta": "துறை 5A தற்போது ஆய்வில் உள்ளது. எதிர்பார்க்கப்படும் காத்திருப்பு நேரம் 20 நிமிடங்கள்.",
+        "hi": "विभाग 5A वर्तमान में निरीक्षण में है। अनुमानित प्रतीक्षा समय 20 मिनट है।"
+      },
+      "scheduleLabel": "Today, 09:00 AM – 12:30 PM"
+    },
+    {
+      "id": "ANN_2",
+      "active": true,
+      "severity": "info",
+      "title": {
+        "en": "Wheelchair & Elderly Lift Access",
+        "ta": "சக்கர நாற்காலி மற்றும் லிப்ட் வசதி",
+        "hi": "व्हीलचेयर और बुजुर्गों के लिए लिफ्ट सुविधा"
+      },
+      "message": {
+        "en": "Use the central Lift near the Reception Fountain for step-free access to Floors 1, 2, and 3.",
+        "ta": "1, 2, 3-ம் தளங்களுக்குச் செல்ல வரவேற்பறை நீரூற்று அருகிலுள்ள லிப்டைப் பயன்படுத்தவும்.",
+        "hi": "पहली, दूसरी और तीसरी मंजिल पर जाने के लिए रिसेप्शन फव्वारे के पास केंद्रीय लिफ्ट का उपयोग करें।"
+      },
+      "scheduleLabel": "All Day"
+    }
+  ]
+}
